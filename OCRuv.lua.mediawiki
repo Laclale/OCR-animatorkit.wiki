@@ -1,0 +1,9 @@
+テーブルdrawpolyのuv部分の補助ツール。
+==ocr_fixuv(tbl,fixeduv)==
+uv座標を記入したテーブルをtblのテーブルに適用させ、それを返す。
+==ocr_filluv(tbl,oo)==
+ocr_fixuvと違い、オブジェクト全体からuvを適用させそれを返す。
+==ocr_filluvn(tbl,ow,oh)==
+ocr_filluvがうまく適用されない時用のwとhを別個指定する版。
+==ocr_trivert(xa,ya,za,xb,yb,zb,xc,yc,zc,ua,va,ub,vb,uc,vc)==
+三角vertexの補助ツール。drawpolyのように使えるが、法線には対応していない。
