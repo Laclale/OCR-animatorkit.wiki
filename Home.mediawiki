@@ -5,3 +5,4 @@ Welcome to the OCR-animatorkit wiki!
 *[[足V4]]
 *[[Penna]]
 *[[立体図形]]
+*[[OCRuv.lua]]
