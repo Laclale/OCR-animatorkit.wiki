@@ -1,3 +1,11 @@
 OCR用のユーティリティLuaファイルです
 ==OCRRoll(ox,oy,oz,rx,ry,rz)==
 rx、ry、rzをradで指定するとox、oy、ozで指定された点の回転後の座標を返します
+==anglepoint(px,py,angle,dist)==
+指定のxy座標からその角度でdistの長さだけ離れた箇所にあるxy座標を返します
+==radpoint(px,py,ar,dist)==
+anglepointのrad版。
+==anglepoint90(angle,size)==
+特定の角度で線を伸ばしたい時、太さの演算を支援する関数。相対座標として使う想定。
+==btween(number,ist,ien)==
+ist以上ien以下を擬似的に表す関数。
