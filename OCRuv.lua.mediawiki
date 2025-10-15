@@ -7,3 +7,5 @@ ocr_fixuvと違い、オブジェクト全体からuvを適用させそれを返
 ocr_filluvがうまく適用されない時用のwとhを別個指定する版。
 ==ocr_trivert(xa,ya,za,xb,yb,zb,xc,yc,zc,ua,va,ub,vb,uc,vc)==
 三角vertexの補助ツール。drawpolyのように使えるが、法線には対応していない。
+
+必ず3つ組で返ってくるので複数回呼び出す時は1つのテーブルに統合してからdrawする事を推奨する。
